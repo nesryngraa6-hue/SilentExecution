@@ -1,0 +1,36 @@
+=== Full profile ===
+2026-12-28T11:24:18.804 | INCIDENT_STARTED | - | - -> - | SUCCESS
+2026-12-28T11:24:18.804 | READ_PROFILE | credentials | - -> - | 2 entries processed
+2026-12-28T11:24:18.804 | READ_PROFILE | cookies | - -> - | 3 entries processed
+2026-12-28T11:24:18.804 | READ_PROFILE | history | - -> - | 4 entries processed
+2026-12-28T11:24:18.804 | BLOCK_FILE | F01 | Available -> Blocked | SUCCESS
+2026-12-28T11:24:18.804 | BLOCK_FILE | F02 | Available -> Blocked | SUCCESS
+2026-12-28T11:24:18.804 | BLOCK_FILE | F03 | Available -> Blocked | SUCCESS
+2026-12-28T11:24:18.804 | BLOCK_FILE | F04 | Available -> Blocked | SUCCESS
+2026-12-28T11:24:18.805 | INCIDENT_COMPLETED | - | - -> - | 4 files blocked
+2026-12-28T11:24:18.805 | RESTORE_FILE | F01 | Blocked -> Available | SUCCESS
+2026-12-28T11:24:18.805 | RESTORE_FILE | F02 | Blocked -> Available | SUCCESS
+2026-12-28T11:24:18.805 | RESTORE_FILE | F03 | Blocked -> Available | SUCCESS
+2026-12-28T11:24:18.805 | RESTORE_FILE | F04 | Blocked -> Available | SUCCESS
+2026-12-28T11:24:18.805 | RESTORE_COMPLETED | - | - -> - | INITIAL_STATE
+Current: {'total': 4, 'available': 4, 'blocked': 0}  {'attempts': 8, 'state_changes': 8}
+
+=== Profile without cookies ===
+2026-12-28T11:24:18.805 | INCIDENT_STARTED | - | - -> - | SUCCESS
+2026-12-28T11:24:18.805 | READ_PROFILE | credentials | - -> - | 2 entries processed
+2026-12-28T11:24:18.805 | READ_PROFILE | cookies | - -> - | ABSENT (0 entries)
+2026-12-28T11:24:18.805 | READ_PROFILE | history | - -> - | 4 entries processed
+2026-12-28T11:24:18.805 | BLOCK_FILE | F10 | Available -> Blocked | SUCCESS
+2026-12-28T11:24:18.805 | BLOCK_FILE | F11 | Available -> Blocked | SUCCESS
+2026-12-28T11:24:18.805 | INCIDENT_COMPLETED | - | - -> - | 2 files blocked
+2026-12-28T11:24:18.805 | RESTORE_FILE | F10 | Blocked -> Available | SUCCESS
+2026-12-28T11:24:18.805 | RESTORE_FILE | F11 | Blocked -> Available | SUCCESS
+2026-12-28T11:24:18.805 | RESTORE_COMPLETED | - | - -> - | INITIAL_STATE
+Current: {'total': 2, 'available': 2, 'blocked': 0}  {'attempts': 4, 'state_changes': 4}
+
+=== F01 blocked twice ===
+2026-12-28T11:24:18.805 | BLOCK_FILE | F01 | Available -> Blocked | SUCCESS
+2026-12-28T11:24:18.805 | BLOCK_FILE | F01 | Blocked -> Blocked | NO_CHANGE
+2026-12-28T11:24:18.805 | RESTORE_FILE | F01 | Blocked -> Available | SUCCESS
+Current: {'total': 1, 'available': 1, 'blocked': 0}  {'attempts': 3, 'state_changes': 2}
+

@@ -1,0 +1,25 @@
+{
+  "name": "Profile without cookies",
+  "profile": {
+    "credentials": [
+      "demo_student / FakePass-001",
+      "demo_admin / FakePass-002"
+    ],
+    "history": [
+      "https://university.example/courses",
+      "https://mail.example/inbox",
+      "https://news.example/security",
+      "https://library.example/search"
+    ]
+  },
+  "files": [
+    {
+      "id": "F10",
+      "name": "exam_schedule.txt"
+    },
+    {
+      "id": "F11",
+      "name": "lab_results.pdf"
+    }
+  ]
+}
